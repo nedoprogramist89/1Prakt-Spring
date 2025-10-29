@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<h1>Калькулятор</h1>
+
+<form method="post" action="/calc/calculate">
+    <input type="number" step="any" name="a" placeholder="A" required>
+    <select name="op">
+        <option value="add">+</option>
+        <option value="sub">-</option>
+        <option value="mul">*</option>
+        <option value="div">/</option>
+    </select>
+    <input type="number" step="any" name="b" placeholder="B" required>
+    <button type="submit">Посчитать</button>
+    </form>
+
+    <p><a href="/home">На главную</a></p>
+</body>
+</html>
